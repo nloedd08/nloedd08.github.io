@@ -1,0 +1,968 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A妈_亲子育儿生活博主_A妈成长陪伴与家庭日常</title>
+<meta name="description" content="A妈品牌官网，专注亲子育儿记录、家庭成长陪伴与生活好物分享，A妈带你了解新手妈妈日常、育儿经验与温暖亲子时光。">
+<meta name="keywords" content="A妈,亲子育儿,家庭日常,育儿经验,成长陪伴">
+<meta name="theme-color" content="#2f6f6a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "A妈",
+  "url": "https://www.example.com/",
+  "description": "A妈专注于亲子育儿记录、成长陪伴与家庭生活方式分享的品牌官网。",
+  "foundingDate": "2019-06-01",
+  "slogan": "陪孩子长大，也陪自己成长",
+  "areaServed": "中国",
+  "sameAs": []
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-deep:#1d4a46;
+  --brand-soft:#e4f2ef;
+  --accent:#e8894f;
+  --accent-soft:#fdeee2;
+  --ink:#1f2b2b;
+  --ink-2:#46595a;
+  --muted:#6d8082;
+  --line:#d8e4e2;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,75,70,.10);
+  --shadow-sm:0 4px 14px rgba(31,75,70,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),#6fb7ad);
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  color:var(--ink);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.92rem;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(232,137,79,.16),transparent 62%),
+    radial-gradient(760px 420px at 0% 0%,rgba(47,111,106,.18),transparent 60%),
+    var(--bg);
+  padding:3.4rem 0 3.8rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#a4541f;
+  border-radius:999px;padding:.32rem .9rem;font-size:.82rem;font-weight:700;letter-spacing:.03em;
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.25;margin:1rem 0 .9rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;margin:0 0 1.5rem;max-width:34rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.hero-stats{
+  display:flex;gap:1.8rem;margin-top:1.9rem;flex-wrap:wrap;
+}
+.hero-stats div{min-width:5.5rem}
+.hero-stats b{display:block;font-size:1.55rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-media{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:var(--shadow);border:6px solid #fff;
+  transform:rotate(.6deg);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:14px;
+  padding:.6rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);
+  box-shadow:var(--shadow-sm);
+}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.5rem,3vw,2.1rem);margin:.4rem 0 .7rem;line-height:1.32;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* About / values */
+.value-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;
+}
+.value-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s,box-shadow .25s,border-color .2s;
+}
+.value-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d8d3}
+.value-card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;margin-bottom:.7rem;
+}
+.value-card h3{margin:.1rem 0 .5rem;font-size:1.08rem}
+.value-card p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem;
+}
+.search-box input{
+  border:none;background:transparent;padding:.35rem .6rem;min-width:11rem;
+  color:var(--ink);font-size:.9rem;outline:none;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.38rem .9rem;font-size:.85rem;font-weight:700;
+}
+.filter-empty{
+  display:none;padding:1.4rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Article cards */
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .25s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d8d3}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.tag{
+  display:inline-block;background:var(--accent-soft);color:#a4541f;
+  border-radius:999px;padding:.18rem .7rem;font-size:.76rem;font-weight:700;margin-bottom:.55rem;
+}
+.card-body h3{margin:0 0 .5rem;font-size:1.06rem;line-height:1.45}
+.card-body p{margin:0 0 1rem;color:var(--ink-2);font-size:.9rem;flex:1}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.7rem;
+}
+.card-actions{display:flex;gap:.45rem;align-items:center}
+.act{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.24rem .68rem;font-size:.78rem;font-weight:700;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.saved[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding:0;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.7rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.04em}
+.timeline h3{margin:.2rem 0 .35rem;font-size:1.06rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:start}
+
+/* Quote */
+.quote-wrap{
+  background:linear-gradient(135deg,var(--brand) 0%,#3f8d84 60%,#57a79b 100%);
+  color:#eaf6f4;border-radius:24px;padding:2.4rem;box-shadow:var(--shadow);
+}
+.quote-wrap h2{color:#fff;margin:.3rem 0 .8rem;font-size:clamp(1.4rem,2.8vw,1.9rem)}
+.quote-wrap .kicker{color:#ffd7b8}
+.quote-wrap p{color:#d8efeb;margin:0 0 1.2rem}
+.quote-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.9rem;margin-top:1.2rem}
+.quote-list div{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:.9rem 1rem;font-size:.9rem;color:#eaf6f4;
+}
+.quote-list b{display:block;color:#fff;font-size:1rem;margin-bottom:.15rem}
+
+/* Products */
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.2rem}
+.prod{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.prod:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.prod img{aspect-ratio:1/1;object-fit:cover}
+.prod-info{padding:1rem 1.05rem 1.15rem}
+.prod-info h3{margin:0 0 .35rem;font-size:.98rem}
+.prod-info .price{color:var(--accent);font-weight:800;font-size:1.02rem}
+.prod-info p{margin:.4rem 0 .8rem;font-size:.85rem;color:var(--ink-2)}
+.prod-info .act{width:100%;justify-content:center;padding:.42rem .7rem}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1rem 1.15rem;font-weight:700;font-size:.98rem;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .chev{transition:transform .25s;color:var(--brand);font-weight:800}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;color:var(--ink-2);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem}
+.faq-a p{margin:.2rem 0}
+
+/* Newsletter */
+.subscribe{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.2rem;box-shadow:var(--shadow-sm);
+}
+.subscribe h2{margin:.3rem 0 .7rem;font-size:clamp(1.4rem,2.6vw,1.85rem)}
+.subscribe p{color:var(--ink-2);margin:0 0 1.1rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1;min-width:12rem;padding:.72rem 1rem;border-radius:12px;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:.94rem;
+}
+.form-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(47,111,106,.14)}
+.form-msg{font-size:.86rem;margin-top:.7rem;min-height:1.2rem;color:var(--brand)}
+.form-msg.err{color:#b23b2e}
+.subscribe-media img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Footer */
+.site-footer{background:#16302e;color:#c6dbd8;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#c6dbd8}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.9rem;color:#a9c5c2;margin:.6rem 0 0;max-width:22rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93aeab;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .28s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{transform:none;max-width:34rem}
+  .two-col{grid-template-columns:1fr;gap:1.8rem}
+  .subscribe{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-sm);display:none;padding:.6rem .9rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .header-actions .btn-ghost{display:none}
+  section{padding:2.6rem 0}
+  .hero{padding:2.4rem 0 2.8rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .subscribe{padding:1.4rem}
+  .quote-wrap{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.3rem}
+  .btn{padding:.58rem .95rem;font-size:.88rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="A妈 首页">
+      <span class="logo-mark" aria-hidden="true">A</span>
+      <span>A妈</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于A妈</a></li>
+        <li><a href="#stories">成长手记</a></li>
+        <li><a href="#journey">陪伴历程</a></li>
+        <li><a href="#goods">生活好物</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost" href="#stories">阅读手记</a>
+      <a class="btn btn-primary" href="#subscribe">订阅陪伴信</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">亲子育儿 · 成长陪伴 · 家庭日常</span>
+        <h1 id="heroTitle">A妈，<em>陪孩子长大</em>，也陪自己成长</h1>
+        <p class="lead">A妈是一个记录真实家庭日常的亲子育儿品牌。我们相信，养育孩子不是一场赶路的比赛，而是一段可以慢慢走的同行。这里有一线妈妈的日常观察、可落地的方法、经得起时间检验的生活好物，以及无数个普通却值得记住的瞬间。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#stories">查看A妈手记</a>
+          <a class="btn btn-ghost" href="#journey">了解陪伴历程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>7年</b><span>亲子陪伴记录</span></div>
+          <div><b>320+</b><span>家庭日常手记</span></div>
+          <div><b>86万</b><span>字成长笔记</span></div>
+          <div><b>12座</b><span>城市亲子走访</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=1200&q=70" alt="A妈与孩子在明亮客厅一起阅读绘本的亲子日常场景" loading="eager" width="1200" height="900">
+        <span class="hero-badge">本周更新 · 冬季亲子居家手记</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">关于 A妈</span>
+        <h2 id="aboutTitle">A妈是谁，我们为什么做这件事</h2>
+        <p>A妈从2019年开始记录第一个孩子的成长，从新手妈妈的慌乱，到慢慢找到属于自己的节奏。我们没有把育儿写成标准答案，而是把它写成一份可以对照、可以借鉴、也可以放下焦虑的陪伴档案。</p>
+      </div>
+      <div class="value-grid">
+        <article class="value-card">
+          <div class="ico" aria-hidden="true">🌱</div>
+          <h3>真实优先</h3>
+          <p>A妈的每篇手记都来自真实家庭场景，不美化、不修饰，把那些手忙脚乱的时刻也完整保留下来。</p>
+        </article>
+        <article class="value-card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>方法可落地</h3>
+          <p>从作息安排到情绪沟通，A妈习惯把复杂的育儿问题拆成今晚就能试一步的小动作。</p>
+        </article>
+        <article class="value-card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>不比较、不评判</h3>
+          <p>每个孩子的节奏不同，A妈不做排名，只提供观察与经验，让父母更有底气地做自己的判断。</p>
+        </article>
+        <article class="value-card">
+          <div class="ico" aria-hidden="true">🏠</div>
+          <h3>家庭共同参与</h3>
+          <p>育儿从来不是一个人的事。A妈的内容鼓励伴侣、长辈一起参与，把家庭变成真正的协作现场。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="alt" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">A妈手记</span>
+        <h2 id="storiesTitle">A妈的成长手记：可筛选的亲子日常档案</h2>
+        <p>按主题浏览A妈近期的记录：情绪沟通、作息习惯、亲子共读与家庭生活。点击标签筛选，或输入关键词即时查找。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="手记分类筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="情绪" aria-pressed="false">情绪沟通</button>
+        <button class="chip" data-tag="作息" aria-pressed="false">作息习惯</button>
+        <button class="chip" data-tag="共读" aria-pressed="false">亲子共读</button>
+        <button class="chip" data-tag="生活" aria-pressed="false">家庭生活</button>
+        <div class="search-box">
+          <label for="storySearch" class="sr-only" style="position:absolute;left:-9999px">搜索A妈手记</label>
+          <input id="storySearch" type="search" placeholder="搜索手记关键词，如 睡眠 / 绘本" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="cards" id="storyList">
+        <article class="card" data-tag="情绪" data-keywords="情绪 发脾气 沟通 共情 幼儿">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=800&q=70" alt="A妈蹲下与情绪激动的孩子在走廊平视沟通的亲子场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">情绪沟通</span>
+            <h3>当孩子摔门大哭时，A妈先做的三件小事</h3>
+            <p>情绪爆发的当下，讲道理往往无效。A妈的经验是先降低音量、蹲下来、把感受说出来，让孩子知道情绪被允许，再谈规则。</p>
+            <div class="card-meta">
+              <span>2026-11-28 · A妈</span>
+              <div class="card-actions">
+                <button class="act like" aria-pressed="false" data-count="128">❤ <span class="n">128</span></button>
+                <button class="act saved" aria-pressed="false">★ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="作息" data-keywords="作息 睡眠 睡前 幼儿 规律">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="A妈在床头为孩子讲睡前故事的温暖灯光场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">作息习惯</span>
+            <h3>把睡前流程缩短到20分钟，孩子反而更快入睡</h3>
+            <p>A妈试过无数种睡前仪式，最后发现流程越简单越好。洗漱、一本书、一盏小灯，重复久了，身体会自己记住困意。</p>
+            <div class="card-meta">
+              <span>2026-11-21 · A妈</span>
+              <div class="card-actions">
+                <button class="act like" aria-pressed="false" data-count="96">❤ <span class="n">96</span></button>
+                <button class="act saved" aria-pressed="false">★ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="共读" data-keywords="亲子共读 绘本 阅读 图书 习惯">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=800&q=70" alt="A妈与孩子并排坐在沙发上共读一本绘本的亲子阅读画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">亲子共读</span>
+            <h3>A妈的绘本清单：一年读完80本，真正被反复翻的只有12本</h3>
+            <p>孩子对绘本的喜好和大人不同。A妈把共读数当乐趣，不拆解，只记录哪些书让孩子主动抱过来。</p>
+            <div class="card-meta">
+              <span>2026-11-14 · A妈</span>
+              <div class="card-actions">
+                <button class="act like" aria-pressed="false" data-count="154">❤ <span class="n">154</span></button>
+                <button class="act saved" aria-pressed="false">★ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-keywords="家庭 生活 家务 收纳 日常">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="A妈整理后的明亮家庭客厅与收纳玩具的日常场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">家庭生活</span>
+            <h3>玩具不再满地跑：A妈家的低门槛收纳法</h3>
+            <p>收纳的关键不是买更多盒子，而是让孩子也能自己完成放回。A妈把常用玩具放在孩子高度，分类标签就一次。</p>
+            <div class="card-meta">
+              <span>2026-11-07 · A妈</span>
+              <div class="card-actions">
+                <button class="act like" aria-pressed="false" data-count="73">❤ <span class="n">73</span></button>
+                <button class="act saved" aria-pressed="false">★ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="情绪" data-keywords="边界 规则 拒绝 哭闹 沟通">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70" alt="A妈在公园里牵着孩子的手散步并轻声交谈的场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">情绪沟通</span>
+            <h3>可以说不，同时不让孩子害怕：A妈的边界沟通练习</h3>
+            <p>拒绝不等于冷漠。A妈会先把孩子的愿望说出来，再给出一个明确而温和的替换选项，让规则有温度。</p>
+            <div class="card-meta">
+              <span>2026-10-30 · A妈</span>
+              <div class="card-actions">
+                <button class="act like" aria-pressed="false" data-count="111">❤ <span class="n">111</span></button>
+                <button class="act saved" aria-pressed="false">★ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-keywords="周末 出行 户外 家庭 陪伴">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="A妈一家在树荫下的草地野餐与孩子追逐的家庭周末场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">家庭生活</span>
+            <h3>周末不出远门，A妈家的半日户外计划</h3>
+            <p>两个小时、一片草地、一碗水和小篮子，就足够让孩子兴奋一天。A妈记录了低准备成本的家庭周末方案。</p>
+            <div class="card-meta">
+              <span>2026-10-23 · A妈</span>
+              <div class="card-actions">
+                <button class="act like" aria-pressed="false" data-count="88">❤ <span class="n">88</span></button>
+                <button class="act saved" aria-pressed="false">★ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的A妈手记，换一个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">陪伴历程</span>
+        <h2 id="journeyTitle">A妈的陪伴历程：从一份笔记到一套方法</h2>
+        <p>七年时间里，A妈的记录从私人的成长笔记，逐渐变成许多家庭可以对照参考的陪伴资料。以下是我们走过的几个阶段。</p>
+      </div>
+      <div class="two-col">
+        <ul class="timeline">
+          <li>
+            <time>2019 · 起点</time>
+            <h3>A妈写下第一篇成长记录</h3>
+            <p>孩子刚出生，A妈把每天的喂养、睡眠和情绪都记在本子上，原本只是为了自己和家人备忘，后来发现这些真实细节最能安抚同样焦虑的父母。</p>
+          </li>
+          <li>
+            <time>2021 · 方法沉淀</time>
+            <h3>形成A妈家庭观察法</h3>
+            <p>经过两年记录，A妈把观察拆成“看见现象—理解需要—小步调整”三步，让原本零散的育儿经验变成可复用的日常方法。</p>
+          </li>
+          <li>
+            <time>2023 · 家庭协作</time>
+            <h3>把伴侣与长辈纳入协作</h3>
+            <p>A妈开始邀请家庭成员一起记录，讨论分工和作息，让育儿不再依赖某一个人的记忆和情绪，而是变成家庭共同维护的日常节奏。</p>
+          </li>
+          <li>
+            <time>2026 · 开放共享</time>
+            <h3>A妈手记公开分享</h3>
+            <p>2026年，A妈把手记整理成可搜索的公开档案，并开设生活好物实测与常见问答，希望帮助更多家庭找到适合自己的育儿节奏。</p>
+          </li>
+        </ul>
+
+        <div class="quote-wrap">
+          <span class="kicker">A妈的陪伴原则</span>
+          <h2>慢一点，反而走得更稳</h2>
+          <p>养孩子的路上，A妈更愿意关注今天的一个小进步，而不是一个遥远的目标。我们把这份耐心写进每一篇手记、每一次分享里。</p>
+          <div class="quote-list">
+            <div><b>先观察</b>不急着纠正，先看清行为背后的需要。</div>
+            <div><b>再沟通</b>用孩子听得懂的话，表达规则与关心。</div>
+            <div><b>一起调整</b>允许方案不完美，允许明天再试一次。</div>
+            <div><b>留出自己</b>家长也需要休息，被照顾的人才能照顾人。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="goods" class="alt" aria-labelledby="goodsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">生活好物</span>
+        <h2 id="goodsTitle">A妈实测的亲子生活好物</h2>
+        <p>A妈只推荐真正用过、愿意长期留在家里的物件。以下物品围绕亲子日常、居家整理与出行陪伴整理，每一样都标明了使用场景，方便你判断是否适合自己家。</p>
+      </div>
+      <div class="prod-grid">
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=600&q=70" alt="A妈推荐的儿童木质积木玩具安静放置在木地板上的场景" loading="lazy" width="600" height="600">
+          <div class="prod-info">
+            <h3>低刺激木质积木组</h3>
+            <p>无尖角、无涂漆，适合1岁以上孩子练习抓握与搭建，A妈家使用率最高的一套玩具。</p>
+            <span class="price">¥ 168</span>
+            <button class="act saved" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=70" alt="A妈家用可折叠收纳箱整理玩具与绘本的整洁客厅一角" loading="lazy" width="600" height="600">
+          <div class="prod-info">
+            <h3>可折叠玩具收纳箱</h3>
+            <p>轻便易提，孩子也能自己放回。不用时可压平收起，适合客厅与儿童房之间的日常整理。</p>
+            <span class="price">¥ 89</span>
+            <button class="act saved" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=600&q=70" alt="A妈推荐的亲子共读绘本摆放在窗边小书桌的阅读场景" loading="lazy" width="600" height="600">
+          <div class="prod-info">
+            <h3>亲子共读绘本套装</h3>
+            <p>节奏舒缓、画面简洁，适合睡前和孩子一起慢慢读。A妈按3至6岁挑选了四季主题。</p>
+            <span class="price">¥ 236</span>
+            <button class="act saved" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+        <article class="prod">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=600&q=70" alt="A妈周末出行使用的轻量折叠野餐垫与水壶在草地上摆放" loading="lazy" width="600" height="600">
+          <div class="prod-info">
+            <h3>家庭半日出行便携包</h3>
+            <p>折叠野餐垫、保温水壶与湿巾收纳袋，A妈周末去公园常备的三件物品。</p>
+            <span class="price">¥ 129</span>
+            <button class="act saved" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);font-size:.86rem">以上价格为A妈实测时的参考价，具体以实际购买渠道为准。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于A妈的常见问题</h2>
+        <p>以下是新读者最常问到的几个问题，点击标题展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">A妈的内容适合什么阶段的家庭？ <span class="chev">+</span></button>
+          <div class="faq-a"><p>A妈的手记覆盖孩子从幼儿期到小学低年级的日常场景，尤其适合正在摸索作息、情绪沟通与家庭协作的父母。内容以观察和经验为主，不做统一标准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">A妈的手记是否经过长期整理？ <span class="chev">+</span></button>
+          <div class="faq-a"><p>A妈从2019年开始记录，到2026年已整理出三百余篇家庭日常手记。每篇都保留了当时的场景与调整过程，方便读者理解方法是在什么情况下形成的。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向A妈投稿或分享自己的育儿记录？ <span class="chev">+</span></button>
+          <div class="faq-a"><p>可以在页脚的“投稿入口”发送邮件，说明你的主题、孩子年龄与记录要点。A妈会优先选择真实、具体、能引发共鸣的家庭故事，并保留作者署名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">A妈推荐的生活好物会定期更新吗？ <span class="chev">+</span></button>
+          <div class="faq-a"><p>会。A妈会根据实际使用情况每季度更新一次清单，下架不再常用或有明显改进空间的物品，并标注更新时间，帮助读者做更匹配的选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">订阅陪伴信会收到哪些内容？ <span class="chev">+</span></button>
+          <div class="faq-a"><p>每月一至两封，包含A妈近期手记摘要、一个可尝试的小方法和一份亲子共读推荐。订阅后可随时退订，不推送频繁营销信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" class="alt" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="kicker">陪伴信</span>
+          <h2 id="subTitle">订阅A妈的月度陪伴信</h2>
+          <p>每月收到A妈的成长手记摘要、一个即用的小方法，以及亲子共读推荐。我们更愿意少写一点，把每一封写得值得读。</p>
+          <form class="form-row" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="subEmail" type="email" name="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+          <p style="font-size:.82rem;color:var(--muted);margin:0">我们承诺不会向第三方分享你的邮箱，你可以随时取消订阅。</p>
+        </div>
+        <div class="subscribe-media">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=70" alt="A妈与家人在窗边喝茶聊天的轻松家庭时刻" loading="lazy" width="900" height="675">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:1.4rem">
+        <span class="kicker">与A妈同行</span>
+        <h2 id="ctaTitle">把陪伴变成每天都能做到的小事</h2>
+        <p>不论你正处于育儿的哪个阶段，A妈都希望这里能给你一点具体的参考、一点被理解的轻松，以及继续走下去的耐心。你可以先读一篇手记，也可以直接订阅陪伴信。</p>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#stories">开始阅读A妈手记</a>
+        <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        <a class="btn btn-ghost" href="mailto:hello@example.com">向A妈投稿</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>A妈</h4>
+        <p>A妈是一个专注亲子育儿、成长陪伴与家庭日常的内容品牌。我们记录真实的妈妈生活，也把可落地的方法分享给更多家庭。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">关于A妈</a></li>
+          <li><a href="#stories">成长手记</a></li>
+          <li><a href="#journey">陪伴历程</a></li>
+          <li><a href="#goods">生活好物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅陪伴信</a></li>
+          <li><a href="mailto:hello@example.com">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注A妈</h4>
+        <ul>
+          <li><a href="#stories">每周手记更新</a></li>
+          <li><a href="#goods">好物实测清单</a></li>
+          <li><a href="#journey">家庭协作方法</a></li>
+          <li><a href="#top">读者留言</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 A妈 · 亲子育儿与成长陪伴</span>
+      <span>页面更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyList .card'));
+  var empty = document.getElementById('filterEmpty');
+  var searchInput = document.getElementById('storySearch');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.getAttribute('data-tag') === activeTag;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(!searchInput.value.trim()){
+      showToast('请输入要搜索的A妈手记关键词');
+    } else {
+      var shown = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(shown ? '找到 ' + shown + ' 篇相关手记' : '没有匹配的手记，换个关键词试试');
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var n = likeBtn.querySelector('.n');
+      var next = pressed ? base : base + 1;
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      n.textContent = next;
+      if(!pressed) showToast('已点赞，感谢你的喜欢');
+      return;
+    }
+    var saveBtn = e.target.closest('.act.saved');
+    if(saveBtn){
+      var isSaved = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', isSaved ? 'false' : 'true');
+      saveBtn.textContent = isSaved ? '★ 收藏' : '★ 已收藏';
+      showToast(isSaved ? '已取消收藏' : '已加入收藏，稍后可回看');
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.className = 'form-msg err';
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.className = 'form-msg';
+    subMsg.textContent = '订阅成功！A妈的下一封陪伴信将发送至 ' + v;
+    showToast('订阅成功，感谢加入A妈的陪伴计划');
+    subForm.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
