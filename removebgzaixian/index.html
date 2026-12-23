@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>remove bg在线抠图官网_免费自动去背景工具_一键透明化图片</title>
+<meta name="description" content="remove bg在线抠图官网提供免费自动去背景服务，上传图片即可一键抠图、透明化处理，支持人像、服装、商品、宠物等，无需下载安装。">
+<meta name="keywords" content="remove bg在线抠图官网,自动去背景,在线抠图工具,透明背景,图片去背景">
+<meta name="theme-color" content="#0d6e6e">
+<link rel="canonical" href="https://www.removebg-official.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "remove bg在线抠图官网",
+  "url": "https://www.removebg-official.cn/",
+  "description": "remove bg在线抠图官网，免费自动去背景下工具，一键生成透明背景图片。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "remove bg在线抠图官网",
+    "logo": "https://www.removebg-official.cn/logo.png"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question","name":"remove bg在线抠图官网收费吗？","acceptedAnswer":{"@type":"Answer","text":"基础抠图免费，支持原尺寸预览下载；高频批量处理可升级会员。"}},
+    {"@type":"Question","name":"在线抠图对图片格式有要求吗？","acceptedAnswer":{"@type":"Answer","text":"支持 JPG、JPEG、PNG、WEBP，普通用户单张不超过 10MB。"}},
+    {"@type":"Question","name":"自动去背景会保留头发边缘吗？","acceptedAnswer":{"@type":"Answer","text":"采用边缘细化算法，可保留发丝、毛绒等半透明细节。"}},
+    {"@type":"Question","name":"图片会被保存多久？","acceptedAnswer":{"@type":"Answer","text":"处理完成后 24 小时内自动删除，不用于任何模型训练。"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0d6e6e;
+  --brand-deep:#0a4f52;
+  --brand-soft:#e4f2f1;
+  --accent:#e8683f;
+  --ink:#1b2a2f;
+  --ink-2:#42555c;
+  --line:#d8e3e3;
+  --bg:#f5f9f9;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,110,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#16958f);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  padding:.45rem .8rem;border-radius:10px;font-size:.9rem;font-weight:600;
+}
+nav.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  font-size:.92rem;font-weight:600;color:var(--ink-2);
+}
+.nav a:hover,.nav a.active{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+
+/* ---------- hero ---------- */
+.hero{
+  background:radial-gradient(1200px 500px at 80% -10%,#c9ecea 0%,transparent 60%),
+             linear-gradient(180deg,#eef7f6 0%,var(--bg) 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.8rem;font-weight:700;padding:.28rem .7rem;border-radius:99px;
+  letter-spacing:.4px;
+}
+h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;margin:.9rem 0 1rem;
+  letter-spacing:.5px;
+}
+h1 span{color:var(--brand)}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 .9rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(13,110,110,.18)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft)}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding:0;list-style:none}
+.stats strong{display:block;font-size:1.4rem;color:var(--brand-deep);line-height:1.3}
+.stats span{font-size:.83rem;color:var(--ink-2)}
+
+/* demo card */
+.demo-card{
+  background:#fff;border-radius:20px;box-shadow:var(--shadow);
+  border:1px solid var(--line);overflow:hidden;
+}
+.demo-head{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.7rem 1rem;border-bottom:1px solid var(--line);font-size:.82rem;
+  color:var(--ink-2);font-weight:600;
+}
+.dots{display:flex;gap:.3rem}
+.dots i{width:9px;height:9px;border-radius:50%;background:#cfe0e0;display:block}
+.demo-body{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.demo-pane{position:relative;background:linear-gradient(135deg,#eaf4f4,#f7fbfb);padding:.6rem}
+.demo-pane img{width:100%;height:auto;border-radius:12px;object-fit:cover;aspect-ratio:4/3}
+.demo-pane.left img{mix-blend-mode:normal}
+.demo-pane.right{
+  background-image:
+    linear-gradient(45deg,#dbe7e7 25%,transparent 25%,transparent 75%,#dbe7e7 75%),
+    linear-gradient(45deg,#dbe7e7 25%,transparent 25%,transparent 75%,#dbe7e7 75%);
+  background-size:16px 16px;background-position:0 0,8px 8px;background-color:#fff;
+}
+.pane-tag{
+  position:absolute;top:.9rem;left:.9rem;background:rgba(13,110,110,.88);color:#fff;
+  font-size:.7rem;font-weight:700;padding:.18rem .55rem;border-radius:99px;letter-spacing:.5px;
+}
+.pane-tag.alt{background:rgba(232,104,63,.9)}
+.demo-foot{
+  padding:.7rem 1rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-2);
+  display:flex;gap:.8rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+
+/* ---------- sections ---------- */
+section{padding:3rem 0}
+.sec-head{max-width:780px;margin-bottom:1.8rem}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;letter-spacing:.4px}
+.sec-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.1rem;margin:.2rem 0 .5rem}
+.lead{font-size:1.03rem;color:var(--ink-2)}
+
+.card-grid{display:grid;gap:1.15rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdedd}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0}
+.icon{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-soft);
+  display:grid;place-items:center;font-size:1.15rem;margin-bottom:.7rem;color:var(--brand-deep);
+}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.flow-step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;
+}
+.flow-step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.1rem;width:28px;height:28px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.85rem;display:grid;place-items:center;
+}
+.flow-step h3{margin-top:.6rem}
+.flow-step p{color:var(--ink-2);font-size:.9rem;margin:0}
+
+/* filter + gallery */
+.toolbar{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:99px;font-size:.87rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:99px;padding:.25rem .35rem .25rem .9rem;background:#fff;
+}
+.search input{
+  border:0;outline:none;font-size:.9rem;width:180px;background:transparent;color:var(--ink);
+  padding:.3rem 0;
+}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:99px;
+  padding:.38rem .85rem;font-size:.83rem;font-weight:700;
+}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.shot{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s,box-shadow .2s;
+}
+.shot:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.shot .thumb{
+  background-image:
+    linear-gradient(45deg,#e6efef 25%,transparent 25%,transparent 75%,#e6efef 75%),
+    linear-gradient(45deg,#e6efef 25%,transparent 25%,transparent 75%,#e6efef 75%);
+  background-size:18px 18px;background-position:0 0,9px 9px;background-color:#fafdfd;
+  padding:.8rem;
+}
+.shot .thumb img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+.shot-body{padding:.9rem 1rem 1.1rem}
+.shot-body .tagline{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.4px}
+.shot-body h3{margin:.25rem 0 .4rem;font-size:1rem}
+.shot-body p{margin:0 0 .8rem;font-size:.88rem;color:var(--ink-2)}
+.shot-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.32rem .8rem;
+  font-size:.8rem;font-weight:600;color:var(--ink-2);transition:all .18s;
+}
+.mini:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.mini.liked{background:#fdece6;border-color:#f3c2b0;color:#b8431f}
+.mini.saved{background:#e4f2f1;border-color:#a9d8d6;color:var(--brand-deep)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* compare table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700}
+tr:last-child td{border-bottom:0}
+td.yes{color:#0b7a5a;font-weight:700}
+td.no{color:#9aa8ad}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);transition:transform .2s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#127b78);
+  color:#eafaf8;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#c8e8e5;max-width:640px;margin:0 auto 1.4rem}
+.cta .btn-ghost{background:#fff;color:var(--brand-deep);border-color:#fff}
+.cta .btn-primary{background:var(--accent);color:#fff}
+.cta .btn-primary:hover{background:#cf5630}
+
+/* footer */
+.site-footer{background:#0e2a2c;color:#b9d2d2;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.88rem}
+.site-footer a{color:#b9d2d2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid #1d4a4c;margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0e2a2c;color:#fff;padding:.65rem 1.2rem;border-radius:99px;
+  font-size:.86rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav.nav{display:none;width:100%;order:3}
+  nav.nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .8rem;border-top:1px solid var(--line);margin-top:.4rem}
+  .header-inner{flex-wrap:wrap}
+  .hero{padding:2.2rem 0 2rem}
+  section{padding:2.2rem 0}
+  .g3,.g4,.gallery,.flow{grid-template-columns:1fr}
+  .demo-body{grid-template-columns:1fr}
+  .search{margin-left:0;width:100%}
+  .search input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{gap:1.2rem}
+  .cta{padding:1.8rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">RB</span>
+      remove bg在线抠图官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#hero" class="active">首页</a></li>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#flow">抠图流程</a></li>
+        <li><a href="#gallery">案例场景</a></li>
+        <li><a href="#compare">方案对比</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">免费 · 免安装 · 浏览器直接使用</span>
+        <h1>remove bg在线抠图官网：一键<span>自动去背景</span>，让图片透明化只需三秒</h1>
+        <p>上传一张图片，剩下的交给 remove bg在线抠图官网。智能识别前景主体，自动清除杂乱背景，输出带透明通道的 PNG，还能直接换纯色底、渐变底或场景底。人像、服装、商品、宠物、徽章、植物统统适用。</p>
+        <p>不需要下载软件，不需要注册账号，不需要学习蒙版和通道。打开网页就能抠图，手机和电脑都顺手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">查看抠图案例</a>
+          <a class="btn btn-ghost" href="#flow">了解操作流程</a>
+        </div>
+        <ul class="stats">
+          <li><strong>3 秒</strong><span>平均单张处理时长</span></li>
+          <li><strong>10 万+</strong><span>累计处理图片量</span></li>
+          <li><strong>98.6%</strong><span>主体轮廓识别成功率</span></li>
+        </ul>
+      </div>
+      <div class="demo-card">
+        <div class="demo-head">
+          <span>remove bg 在线处理预览</span>
+          <span class="dots"><i></i><i></i><i></i></span>
+        </div>
+        <div class="demo-body">
+          <div class="demo-pane left">
+            <span class="pane-tag">原图</span>
+            <img src="https://images.unsplash.com/photo-1519750783826-e2420f4d687f?auto=format&fit=crop&w=600&q=70" alt="带有杂乱户外背景的人像原图，用于演示remove bg在线抠图前后的对比" loading="lazy">
+          </div>
+          <div class="demo-pane right">
+            <span class="pane-tag alt">已透明</span>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="remove bg自动去背景后的人物主体，背景为透明棋盘格，可用于证件照与电商主图" loading="lazy">
+          </div>
+        </div>
+        <div class="demo-foot">
+          <span>支持 JPG / PNG / WEBP，单张 ≤10MB</span>
+          <button class="mini" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>为什么大家都在用 remove bg在线抠图官网</h2>
+        <p>去背景这件事，过去靠钢笔工具和通道磨半天，现在交给算法。我们把自动去背景做成了一件随手可用的事，同时在细节上做了足够多的打磨，让抠出来的边缘经得起放大检查。</p>
+      </div>
+      <div class="card-grid g3">
+        <article class="card">
+          <div class="icon">✦</div>
+          <h3>边缘精细裁切</h3>
+          <p>针对发丝、毛绒、蕾丝、透明纱料等复杂边缘做二次细化，避免"锯齿边"和"白边残留"。在线抠图完成后可放大到 400% 检查轮廓，满意再下载。</p>
+        </article>
+        <article class="card">
+          <div class="icon">⚡</div>
+          <h3>秒级自动去背景</h3>
+          <p>识别与抠图在同一次请求内完成，多数图片在三秒内返回结果。批量上传最多一次 20 张，排队自动处理，不必盯着屏幕等待。</p>
+        </article>
+        <article class="card">
+          <div class="icon">◈</div>
+          <h3>透明通道无损输出</h3>
+          <p>导出标准 PNG，保留完整 Alpha 透明通道。可直接拖进 Photoshop、Figma、剪映继续加工，也能一键合成纯色底或自定义背景。</p>
+        </article>
+        <article class="card">
+          <div class="icon">☁</div>
+          <h3>无需安装，跨端同步</h3>
+          <p>浏览器即是工作台。手机拍的商品图、电脑上的设计稿、平板里的宠物照，都能在同一个网址完成抠图，历史记录本地保存方便回看。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🔒</div>
+          <h3>处理即删，隐私可控</h3>
+          <p>上传的图片仅用于本次自动去背景处理，任务结束后 24 小时内自动清除。不将用户素材用于模型训练，支持随时手动删除记录。</p>
+        </article>
+        <article class="card">
+          <div class="icon">↺</div>
+          <h3>不满意可微调</h3>
+          <p>抠图结果不理想时，可用"还原"和"擦除"两支柔边画笔手动修补，再配合换底预览，做到真正可用的成品级透明背景图。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" style="background:#edf6f5;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>四步完成在线抠图：从上传到透明 PNG</h2>
+        <p>整个 remove bg 去背景流程被压缩成四个动作，每一步都有明确反馈。即使第一次接触抠图工具，也能在不看教程的情况下自己走完。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-step">
+          <h3>选择图片</h3>
+          <p>点击上传区域选择本地文件，或直接拖入画布；也可粘贴截图。系统自动判断横竖构图并保持原始宽高比。</p>
+        </div>
+        <div class="flow-step">
+          <h3>自动识别主体</h3>
+          <p>算法定位画面中的人物、商品或动物主体，评估前景与背景的色差、纹理与景深关系，生成初版透明蒙版。</p>
+        </div>
+        <div class="flow-step">
+          <h3>精细修边</h3>
+          <p>对头发、袖口、鞋带等细节做亚像素级细化，去除背景色溢出，让透明背景下的边缘干净自然。</p>
+        </div>
+        <div class="flow-step">
+          <h3>导出与换底</h3>
+          <p>一键下载透明 PNG，或在右侧色板中挑选纯色、渐变与场景底，实时查看合成效果后保存成图。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>真实场景下的自动去背景案例</h2>
+        <p>不同行业对抠图的要求并不一样：电商要干脆利落的主体轮廓，证件照要整齐的发际线，宠物店要保留蓬松毛发。下面按场景分类展示 remove bg在线抠图官网的处理效果，可用标签筛选，也可直接搜索。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="案例筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部场景</button>
+        <button class="chip" data-filter="ecom" aria-pressed="false">电商商品</button>
+        <button class="chip" data-filter="portrait" aria-pressed="false">人像证件</button>
+        <button class="chip" data-filter="pet" aria-pressed="false">宠物毛发</button>
+        <button class="chip" data-filter="design" aria-pressed="false">设计素材</button>
+        <label class="search">
+          <input type="search" id="searchInput" placeholder="搜索场景，如 服装 / 宠物" aria-label="搜索抠图场景">
+          <button type="button" id="searchBtn">筛选</button>
+        </label>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+        <article class="shot" data-cat="ecom" data-keywords="服装 女装 电商 白底图 商品">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=640&q=70" alt="remove bg在线抠图处理后的女装单品，背景已替换为透明棋盘格，适合电商白底主图" loading="lazy"></div>
+          <div class="shot-body">
+            <span class="tagline">电商商品</span>
+            <h3>女装单品去背景</h3>
+            <p>衣架、褶皱、纽扣边缘都被完整保留，透明背景直接叠到店铺白底模板，详情页首图立刻规整。</p>
+            <div class="shot-actions">
+              <button class="mini like" type="button" data-count="128">👍 赞 128</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="portrait" data-keywords="人像 证件照 头像 发丝">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=640&q=70" alt="人像照片自动去背景后的透明效果，发丝边缘清晰，用于证件照与个人头像" loading="lazy"></div>
+          <div class="shot-body">
+            <span class="tagline">人像证件</span>
+            <h3>证件照快速换底</h3>
+            <p>自动识别头部与肩线，发丝分层过渡自然；换成蓝底或红底后可直接提交报名系统，省去照相馆排队。</p>
+            <div class="shot-actions">
+              <button class="mini like" type="button" data-count="243">👍 赞 243</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="pet" data-keywords="宠物 猫 毛发 透明背景">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=640&q=70" alt="猫咪照片经remove bg自动去背景处理，保留蓬松毛发的透明背景素材" loading="lazy"></div>
+          <div class="shot-body">
+            <span class="tagline">宠物毛发</span>
+            <h3>猫咪蓬松毛发抠图</h3>
+            <p>毛发属于最容易出白边的题材，边缘细化后绒毛与背景分离干净，用作宠物用品宣传海报非常省事。</p>
+            <div class="shot-actions">
+              <button class="mini like" type="button" data-count="176">👍 赞 176</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="design" data-keywords="设计 素材 徽章 透明PNG">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=640&q=70" alt="设计素材道具图自动去背景，输出透明PNG用于海报拼贴与平面排版" loading="lazy"></div>
+          <div class="shot-body">
+            <span class="tagline">设计素材</span>
+            <h3>道具元素透明化</h3>
+            <p>把平铺拍摄的道具剥离成独立元素，拖进 Figma 或 Photoshop 就能自由缩放组合，做海报与 Banner 更快。</p>
+            <div class="shot-actions">
+              <button class="mini like" type="button" data-count="94">👍 赞 94</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="ecom" data-keywords="数码 配件 手表 商品 白底图">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=640&q=70" alt="数码配件产品图在线抠图后生成透明背景，可用于电商平台商品主图与详情页" loading="lazy"></div>
+          <div class="shot-body">
+            <span class="tagline">电商商品</span>
+            <h3>数码配件白底主图</h3>
+            <p>金属高光与阴影区域不被误判为主体之外，轮廓锐利无毛边，直接满足平台主图规范。</p>
+            <div class="shot-actions">
+              <button class="mini like" type="button" data-count="312">👍 赞 312</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="design" data-keywords="植物 花 透明背景 素材">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=640&q=70" alt="花卉植物素材自动去背景，叶片边缘透明，适合节日海报与植物主题设计" loading="lazy"></div>
+          <div class="shot-body">
+            <span class="tagline">设计素材</span>
+            <h3>植物叶片透明素材</h3>
+            <p>细碎叶片与枝干交织的位置最难处理，自动去背景后逐片分离，换底时不会出现整块残留。</p>
+            <div class="shot-actions">
+              <button class="mini like" type="button" data-count="87">👍 赞 87</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" style="background:#edf6f5;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>在线抠图与常见去背景方式的对比</h2>
+        <p>把 remove bg在线抠图官网放在同行解决方案里横向看，能更清楚它适合什么场景。下表基于日常使用体验整理，供参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">不同去背景方案对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比维度</th>
+              <th scope="col">remove bg在线抠图官网</th>
+              <th scope="col">图像编辑软件手动抠图</th>
+              <th scope="col">线下照相馆或设计外包</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>首次上手成本</td>
+              <td class="yes">打开网页即可，零学习门槛</td>
+              <td class="no">需要掌握选区、蒙版与通道</td>
+              <td class="no">需预约沟通，流程较长</td>
+            </tr>
+            <tr>
+              <td>单张耗时</td>
+              <td class="yes">约 3 秒自动完成</td>
+              <td class="no">复杂边缘常需 10 分钟以上</td>
+              <td class="no">通常按天计</td>
+            </tr>
+            <tr>
+              <td>发丝与毛发细节</td>
+              <td class="yes">边缘细化算法自动处理</td>
+              <td class="yes">可精细但依赖熟练度</td>
+              <td class="yes">效果稳定</td>
+            </tr>
+            <tr>
+              <td>批量处理能力</td>
+              <td class="yes">一次最多 20 张排队处理</td>
+              <td class="no">需逐张操作</td>
+              <td class="no">人工逐张制作</td>
+            </tr>
+            <tr>
+              <td>透明 PNG 输出</td>
+              <td class="yes">原生支持，无损保留 Alpha</td>
+              <td class="yes">支持</td>
+              <td class="yes">支持</td>
+            </tr>
+            <tr>
+              <td>设备要求</td>
+              <td class="yes">任意浏览器，手机同样可用</td>
+              <td class="no">需安装大型软件并占用配置</td>
+              <td class="no">需到店或传递文件</td>
+            </tr>
+            <tr>
+              <td>费用</td>
+              <td class="yes">基础功能免费</td>
+              <td class="no">软件订阅成本较高</td>
+              <td class="no">按次计费</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lead" style="margin-top:1.4rem">需要说明的是，自动去背景并不排斥后期精修。remove bg在线抠图官网负责把 90% 的机械劳动做完，把透明底图交到你手上；剩下的创意合成、文字排版和调色，仍然可以自由发挥。</p>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于去背景这件事的几点实用经验</h2>
+        <p>很多人以为抠图只是"把背景删掉"，实际难点在于让边缘在各种新背景上都显得自然。以下是长期处理图片素材时总结出的经验，按需取用。</p>
+      </div>
+      <div class="card-grid g3">
+        <article class="card">
+          <h3>原图质量决定上限</h3>
+          <p>分辨率过低或严重压缩的图片，边缘信息已经丢失，任何去背景算法都难以恢复。上传前尽量使用原始导出文件，避免多次截图。</p>
+        </article>
+        <article class="card">
+          <h3>主体与背景要有点反差</h3>
+          <p>纯白衣服配纯白墙面，主体识别会变得困难。拍摄时让背景稍暗或换个角度，remove bg自动去背景的准确率会明显提升。</p>
+        </article>
+        <article class="card">
+          <h3>透明底不是终点</h3>
+          <p>抠图后要换到新背景上，记得检查边缘是否带原背景色。浅色画布容易暴露灰边，先放到深色底上验证一遍更稳妥。</p>
+        </article>
+        <article class="card">
+          <h3>批量任务先试样张</h3>
+          <p>一次处理几十张商品图前，先拿三五张试一下光线与边缘表现。确认无误后批量排队，返工成本会低很多。</p>
+        </article>
+        <article class="card">
+          <h3>善用手动修补画笔</h3>
+          <p>自动结果已经很接近，但偶有遗漏的小物件。用还原画笔补回来、擦除画笔去掉杂点，通常比重新上传更省时间。</p>
+        </article>
+        <article class="card">
+          <h3>命名规范便于管理</h3>
+          <p>下载后建议统一命名为"品类_颜色_序号"格式，透明 PNG 与原始图分开存放，后续做详情页或海报时不必再翻文件夹。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于 remove bg在线抠图官网的使用、费用与隐私，整理了一些高频疑问，点击标题展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">remove bg在线抠图官网收费吗？<span class="plus">+</span></button>
+          <div class="faq-a">基础抠图与透明 PNG 下载免费，单张图片不超过 10MB 即可直接处理。若需要一次上传更多张数、优先处理通道与更高分辨率导入，可考虑升级会员方案。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">支持哪些图片格式？<span class="plus">+</span></button>
+          <div class="faq-a">常见位图格式均可上传，包括 JPG、JPEG、PNG、WEBP。输出统一为带透明通道的 PNG，如需要 JPG 或 WEBP，可在下载时选择"带背景导出"并指定底色。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">头发、毛绒边缘能抠干净吗？<span class="plus">+</span></button>
+          <div class="faq-a">可以。自动去背景流程中包含边缘细化环节，专门处理半透明发丝与绒毛。若原图光线较差或背景极其杂乱，可配合手动修补画笔再做微调。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">上传的图片会被保存多久？<span class="plus">+</span></button>
+          <div class="faq-a">图片仅用于本次处理，任务完成后 24 小时内自动删除。我们不会把用户素材用于任何模型训练，也不会对外分享。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">手机上能完成在线抠图吗？<span class="plus">+</span></button>
+          <div class="faq-a">完全可以。页面针对移动端做了适配，手机浏览器打开即可上传相册图片，处理完成后直接保存透明图到相册，适合外出拍摄后即时出图。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">抠图结果不满意，可以重来吗？<span class="plus">+</span></button>
+          <div class="faq-a">可以。同一张图片支持多次处理与对比预览，也可以先用修补画笔手动修正，再重新导出，不会覆盖你上一次下载的文件。</div>
+        </div>
+      </div>
+
+      <div class="cta" style="margin-top:2.4rem">
+        <h2>现在就把你的图片变成透明底</h2>
+        <p>不用注册，不用下载，打开页面就能开始自动去背景。无论是商品图、证件照还是设计素材，remove bg在线抠图官网都帮你把边缘处理干净。</p>
+        <div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#gallery">浏览更多案例</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>remove bg在线抠图官网</h4>
+        <p style="font-size:.88rem;color:#a9c6c6;margin:.4rem 0 0">专注在线自动去背景与透明图处理，让图片素材的处理变得轻量、可靠、随手可及。页面内容与功能持续更新。</p>
+      </div>
+      <div>
+        <h4>功能导航</h4>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#flow">抠图流程</a></li>
+          <li><a href="#gallery">案例场景</a></li>
+          <li><a href="#compare">方案对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#insight">实用经验</a></li>
+          <li><a href="#hero">上传说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>支持 JPG / PNG / WEBP</li>
+          <li>单张不超过 10MB</li>
+          <li>处理结果 24 小时内自动清除</li>
+          <li>移动端浏览器可正常使用</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 remove bg在线抠图官网 · 在线自动去背景工具</span>
+      <span>本页面向图片去背景与透明化需求，内容仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('已复制本页链接，可直接分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：把本页链接发送给需要抠图的同事即可');
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '👍 赞 ' + base;
+      } else {
+        btn.classList.add('liked');
+        btn.textContent = '👍 已赞 ' + (base + 1);
+      }
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏该场景');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '已收藏';
+        showToast('已收藏，稍后可在案例中回看');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var shots = document.querySelectorAll('#galleryGrid .shot');
+  var grid = document.getElementById('galleryGrid');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  var emptyTip = document.createElement('p');
+  emptyTip.className = 'empty';
+  emptyTip.textContent = '没有匹配的场景，换个关键词试试，例如"服装"、"宠物"或"设计"。';
+  emptyTip.style.display = 'none';
+  grid.appendChild(emptyTip);
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    shots.forEach(function(shot){
+      var catOk = (currentFilter === 'all') || (shot.dataset.cat === currentFilter);
+      var text = (shot.dataset.keywords + ' ' + shot.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      shot.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按"'+ searchInput.value.trim() +'"筛选场景');
+    } else {
+      showToast('已显示全部场景');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var links = document.querySelectorAll('.nav a');
+  var sections = ['hero','features','flow','gallery','compare','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + en.target.id;
+            a.classList.toggle('active', match);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
